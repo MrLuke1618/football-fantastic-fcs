@@ -41068,7 +41068,7 @@ function Overlay({
           ),
           children
         ] }),
-        /* @__PURE__ */ jsx4("div", { className: "w-full text-center text-[11px] text-slate-400 border-t border-slate-800 pt-2", children: "@2026. Developed by MrLuke1618." })
+        /* @__PURE__ */ jsx4("div", { className: "w-full text-center text-[11px] text-slate-400 border-t border-slate-800 pt-2", children: (new Date().getFullYear() > 2026 ? `@2026 - ${new Date().getFullYear()}. Developed by MrLuke1618` : "@2026. Developed by MrLuke1618.") })
       ] }) })
     }
   );
@@ -73699,7 +73699,7 @@ function StickmanGoalLoadingSplashCanvas({
           }) }),
           /* @__PURE__ */ jsx8("div", { className: "w-full text-xs font-bold text-emerald-200 leading-normal py-0.5 text-center break-words", children: phaseSubtitle })
         ] }),
-        /* @__PURE__ */ jsx8("div", { className: "w-full bg-slate-950 border border-amber-500/40 rounded-xl px-4 py-2 text-xs sm:text-sm font-black text-amber-400 tracking-wide leading-normal text-center shadow-inner", children: "@2026. Developed by MrLuke1618." })
+        /* @__PURE__ */ jsx8("div", { className: "w-full bg-slate-950 border border-amber-500/40 rounded-xl px-4 py-2 text-xs sm:text-sm font-black text-amber-400 tracking-wide leading-normal text-center shadow-inner", children: (new Date().getFullYear() > 2026 ? `@2026 - ${new Date().getFullYear()}. Developed by MrLuke1618` : "@2026. Developed by MrLuke1618.") })
       ] }) })
     }
   );
@@ -96908,7 +96908,7 @@ function App() {
                               ),
                               /* @__PURE__ */ jsx11("span", { children: `${ui.officialThemeSong}: ${FAN_MUSIC_LIBRARY[0].title} (${FAN_MUSIC_LIBRARY[0].bpm} BPM)` })
                             ] }),
-                            /* @__PURE__ */ jsx11("span", { className: "text-amber-300 font-black", children: "@2026. Developed by MrLuke1618." })
+                            /* @__PURE__ */ jsx11("span", { className: "text-amber-300 font-black", children: (new Date().getFullYear() > 2026 ? `@2026 - ${new Date().getFullYear()}. Developed by MrLuke1618` : "@2026. Developed by MrLuke1618.") })
                           ] })
                         ] }) : (
                           /* ======================================================
@@ -102254,7 +102254,7 @@ function App() {
                           children: "NEXT TEAM \u25B6"
                         }
                       ),
-                      /* @__PURE__ */ jsx11("span", { className: "text-[10px] text-slate-400 font-semibold hidden md:inline", children: "@2026. Developed by MrLuke1618." })
+                      /* @__PURE__ */ jsx11("span", { className: "text-[10px] text-slate-400 font-semibold hidden md:inline", children: (new Date().getFullYear() > 2026 ? `@2026 - ${new Date().getFullYear()}. Developed by MrLuke1618` : "@2026. Developed by MrLuke1618.") })
                     ] }),
                     startInfoPopup === "SQUAD_PREVIEW" && /* @__PURE__ */ jsx11("div", { className: "absolute inset-0 z-50 bg-slate-950 overflow-hidden touch-none flex items-center justify-center p-4", children: /* @__PURE__ */ jsx11("div", { className: "w-full max-w-2xl max-h-[95dvh] flex flex-col items-center overflow-hidden", children: /* @__PURE__ */ jsxs9("div", { className: "w-full bg-slate-900 border-2 border-emerald-400 rounded-2xl p-4 shadow-2xl flex flex-col gap-3 overflow-hidden", children: [
                       /* @__PURE__ */ jsxs9("div", { className: "flex items-center justify-between border-b border-slate-800 pb-2", children: [
