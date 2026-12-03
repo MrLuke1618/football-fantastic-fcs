@@ -1,0 +1,6 @@
+promo/
+youtube_publish/
+BUG_RECEIPTS/
+node_modules/
+.wrangler/
+playtest.bat
